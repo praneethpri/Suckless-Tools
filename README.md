@@ -12,7 +12,7 @@ Upstream project: [slock](https://tools.suckless.org/slock/).
 
 ## st 0.9.3
 
-- Adds a 2,000-line scrollback buffer. The template in [st/config.def.h](st/config.def.h) binds Shift+Page Up and Shift+Page Down. My checked-in [st/config.h](st/config.h) does not currently bind those keys.
+- Adds a 2,000-line scrollback buffer. Press **Shift+Page Up** to scroll back and **Shift+Page Down** to scroll toward the latest output.
 - Copies selected text to the X11 clipboard as well as the primary selection. This lets me paste a terminal selection into other applications with their usual paste shortcut.
 - Adds `-G WIDTHxHEIGHT` for pixel-based window sizing. The usual `-g COLSxROWS` option still sizes the window in character cells.
 - Uses Iosevka at 14 px in my local configuration and sets the terminal type to `xterm-256color`.
