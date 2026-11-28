@@ -1,0 +1,7 @@
+/st/st
+/slock/slock
+*.o
+*.orig
+*.rej
+/st/*.new
+/slock/*.new
